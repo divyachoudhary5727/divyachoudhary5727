@@ -46,15 +46,22 @@ Analysed 16 quarters of NPCI data with 10 SQL queries. Quarterly transaction vol
 
 Turns notes or PDFs into summaries, flashcards and quizzes. **[Try the live app →](https://studypilot-ai-app.streamlit.app/)**
 
-## GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=divyachoudhary5727&show_icons=true&hide_border=true&bg_color=0D1117&title_color=1F6FEB&icon_color=1F6FEB&text_color=C9D1D9" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyachoudhary5727&layout=compact&hide_border=true&bg_color=0D1117&title_color=1F6FEB&text_color=C9D1D9" alt="Top languages">
+  <img src="https://github-readme-stats.vercel.app/api?username=divyachoudhary5727&show_icons=true&bg_color=030312&title_color=58a6ff&icon_color=58a6ff&text_color=ffffff&border_color=30363d" alt="GitHub stats">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=divyachoudhary5727&bg_color=0D1117&color=1F6FEB&line=1F6FEB&point=FFFFFF&area=true&hide_border=true" alt="Contribution graph">
+  <img src="https://streak-stats.demolab.com/?user=divyachoudhary5727&background=030312&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideNums=58a6ff&currStreakNum=ffffff&sideLabels=ffffff&dates=8b949e&border=30363d" alt="GitHub streak">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyachoudhary5727&layout=compact&bg_color=030312&title_color=58a6ff&text_color=ffffff&border_color=30363d" alt="Top languages">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=divyachoudhary5727&bg_color=030312&color=58a6ff&line=58a6ff&point=FFFFFF&area=true&hide_border=true" alt="Contribution graph">
 </p>
 
 ## Let's Connect
